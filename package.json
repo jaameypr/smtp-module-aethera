@@ -1,0 +1,21 @@
+{
+  "name": "smtp-module-aethera",
+  "version": "1.0.0",
+  "description": "Optional SMTP mail module for Aethera — sends transactional emails via nodemailer",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.14"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "@types/nodemailer": "^6.4.14",
+    "typescript": "^5.4.5"
+  }
+}
